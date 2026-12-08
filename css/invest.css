@@ -1,0 +1,476 @@
+ * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+
+    .gold-text {
+      background: linear-gradient(120deg, #E8D18A, #B28A32, #EBD38E);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .hero-bg {
+      background:
+        linear-gradient(90deg, rgba(8, 28, 17, .96), rgba(12, 37, 23, .83), rgba(8, 28, 17, .48)),
+        url("https://images.unsplash.com/photo-1610375461246-83df859d849d?auto=format&fit=crop&w=2000&q=85");
+      background-size: cover;
+      background-position: center;
+    }
+
+    .section-label {
+      letter-spacing: .22em;
+    }
+
+    .gold-line {
+      height: 3px;
+      width: 65px;
+      background: linear-gradient(to right, #C6A34A, #E8D18A);
+    }
+
+    .investment-card {
+      transition: transform .3s ease, box-shadow .3s ease;
+    }
+
+    .investment-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 45px rgba(0,0,0,.12);
+    }
+
+    .timeline-item {
+      position: relative;
+    }
+
+    .timeline-item::before {
+      content: "";
+      position: absolute;
+      width: 13px;
+      height: 13px;
+      border-radius: 50%;
+      background: #C6A34A;
+      left: -7px;
+      top: 5px;
+      border: 3px solid #fff;
+      box-shadow: 0 0 0 2px #C6A34A;
+    }
+
+    .dark .timeline-item::before {
+      border-color: #102B1B;
+    }
+
+    .mobile-menu {
+      transition: transform .3s ease, opacity .3s ease;
+    }
+
+    .mobile-menu.hidden-menu {
+      transform: translateX(100%);
+      opacity: 0;
+      pointer-events: none;
+    }
+
+
+
+.whatsapp-float {
+  position: fixed;
+  right: 25px;
+  bottom: 35px;
+  z-index: 9999;
+  display: flex;
+  width: 58px;
+  height: 58px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  background: #25D366;
+  color: #ffffff;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, .22);
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.whatsapp-float:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, .28);
+}
+
+.whatsapp-float:focus-visible {
+  outline: 3px solid #C6A34A;
+  outline-offset: 4px;
+}
+
+@media (max-width: 640px) {
+  .whatsapp-float {
+    right: 18px;
+    bottom: 20px;
+    width: 54px;
+    height: 54px;
+  }
+}
+
+
+
+
+    .faq-answer {
+      display: none;
+    }
+
+    .faq-answer.open {
+      display: block;
+    }
+
+    .faq-icon {
+      transition: transform .3s ease;
+    }
+
+    .faq-icon.rotate {
+      transform: rotate(45deg);
+    }
+
+    .dark input,
+    .dark textarea,
+    .dark select {
+      background: #172B20;
+      color: white;
+      border-color: #365341;
+    }
+
+    .dark input::placeholder,
+    .dark textarea::placeholder {
+      color: #a3b4a8;
+    }
+
+    .reveal {
+      animation: fadeUp .8s ease both;
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(25px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+
+html,
+body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+img,
+video,
+iframe {
+  max-width: 100%;
+}
+
+img {
+  height: auto;
+}
+
+section,
+footer,
+header {
+  min-width: 0;
+}
+
+p,
+h1,
+h2,
+h3,
+h4,
+a,
+span {
+  overflow-wrap: break-word;
+}
+
+button,
+input,
+textarea,
+select {
+  max-width: 100%;
+}
+
+
+nav {
+  width: 100%;
+  min-width: 0;
+}
+
+nav > a img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+nav button,
+nav a {
+  flex-shrink: 0;
+}
+
+@media (max-width: 767px) {
+  nav {
+    min-height: 76px;
+  }
+
+  nav > a {
+    max-width: 42%;
+  }
+
+  nav > a img {
+    max-width: 125px;
+  }
+}
+
+@media (max-width: 380px) {
+  nav {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+
+  nav > a img {
+    max-width: 105px;
+  }
+
+  nav button {
+    width: 34px;
+    height: 34px;
+  }
+
+  nav > div {
+    gap: 6px;
+  }
+
+  nav > div a {
+    padding: 9px 10px;
+    font-size: 9px;
+  }
+}
+
+.hero-bg {
+  width: 100%;
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-bg h1 {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 640px) {
+  .hero-bg {
+    min-height: 540px;
+    padding-top: 90px;
+    padding-bottom: 35px;
+  }
+
+  .hero-bg h1 {
+    font-size: clamp(2rem, 8vw, 3rem);
+    line-height: 1.15;
+  }
+
+  .hero-bg p {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  .hero-bg a {
+    padding: 13px 19px;
+    font-size: 12px;
+  }
+}
+
+
+.investment-card {
+  min-width: 0;
+  width: 100%;
+}
+
+section > div {
+  min-width: 0;
+}
+
+@media (max-width: 640px) {
+  section {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  section img {
+    max-width: 100%;
+  }
+
+  .investment-card {
+    padding: 22px;
+  }
+
+  .investment-card h3 {
+    overflow-wrap: anywhere;
+  }
+}
+
+
+#investment-plans .grid {
+  align-items: stretch;
+}
+
+#investment-plans .investment-card {
+  min-width: 0;
+  height: 100%;
+}
+
+#investment-plans h3 {
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 400px) {
+  #investment-plans .investment-card {
+    padding: 20px 16px;
+  }
+
+  #investment-plans .investment-card h3 {
+    font-size: 25px;
+  }
+}
+
+.timeline-item {
+  min-width: 0;
+}
+
+@media (max-width: 480px) {
+  .timeline-item h3 {
+    font-size: 18px;
+  }
+
+  .timeline-item p {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+}
+
+
+#contact a {
+  min-width: 0;
+}
+
+#contact input,
+#contact textarea,
+#contact select {
+  width: 100%;
+  min-width: 0;
+}
+
+@media (max-width: 640px) {
+  #contact input,
+  #contact textarea,
+  #contact select {
+    font-size: 16px;
+  }
+}
+
+
+.whatsapp-float {
+  position: fixed !important;
+  right: 20px !important;
+  bottom: 20px !important;
+  z-index: 99999 !important;
+  width: 58px;
+  height: 58px;
+}
+
+@media (max-width: 640px) {
+  .whatsapp-float {
+    right: 15px !important;
+    bottom: 15px !important;
+    width: 54px;
+    height: 54px;
+  }
+}
+
+@media (max-width: 380px) {
+  .whatsapp-float {
+    right: 12px !important;
+    bottom: 12px !important;
+    width: 50px;
+    height: 50px;
+  }
+}
+
+
+.faq-question {
+  min-width: 0;
+  text-align: left;
+}
+
+.faq-answer {
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 480px) {
+  .faq-question {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+}
+
+
+footer {
+  width: 100%;
+  overflow: hidden;
+}
+
+footer img {
+  max-width: 100%;
+  object-fit: contain;
+}
+
+footer a {
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 640px) {
+  footer .grid {
+    gap: 32px;
+  }
+
+  footer {
+    text-align: left;
+  }
+}
+
+
+@media (max-width: 320px) {
+  body {
+    font-size: 14px;
+  }
+
+  .hero-bg h1 {
+    font-size: 30px;
+  }
+
+  .hero-bg a {
+    padding: 11px 14px;
+    font-size: 11px;
+  }
+
+  .investment-card {
+    padding: 16px;
+  }
+}

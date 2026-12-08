@@ -1,0 +1,1994 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#102B1B" />
+  <link rel="icon" type="image/png" href="image/favicon.png">
+
+  <title>Vento-Prime | Mining, Minerals & Global Resources</title>
+
+  <link rel="stylesheet" href="css/index.css">
+
+  <meta
+    name="description"
+    content="Vento-Prime is an international solid minerals mining company specializing in precious metals, critical minerals, responsible resource development and global commodity supply."
+  />
+  <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+ 
+  <script src="https://cdn.tailwindcss.com"></script>
+
+   <script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ["DM Sans", "sans-serif"],
+            heading: ["Manrope", "sans-serif"]
+          },
+          colors: {
+            vento: {
+              green: "#76D936",
+              gold: "#FFC928",
+              dark: "#102B1B",
+              deep: "#174D26",
+              light: "#EAF8E1",
+              charcoal: "#172019",
+              grey: "#F4F6F2",
+              muted: "#D6A900"
+            }
+          },
+          boxShadow: {
+            premium: "0 20px 60px rgba(16,43,27,0.12)"
+          }
+        }
+      }
+    };
+  </script>
+
+   <script>
+    try {
+      if (localStorage.getItem("vento-prime-theme") === "dark") {
+        document.documentElement.classList.add("dark");
+      }
+    } catch (error) {}
+  </script>
+
+</head>
+
+<body class="bg-white text-vento-charcoal transition-colors duration-300 dark:bg-[#0B1710] dark:text-gray-100">
+
+ <header class="sticky top-0 z-50 border-b border-gray-200/80 bg-white/95 backdrop-blur-xl dark:border-white/10 dark:bg-[#102B1B]/95">
+    <nav class="mx-auto flex max-w-7xl items-center justify-between gap-5 px-5 py-4 lg:px-10">
+
+ <a href="#home" class="flex shrink-0 items-center gap-3">
+  <img
+    src="image/logo.png"
+    alt="Vento-Prime Logo"
+    class="h-14 w-auto object-contain"
+  />
+ </a>
+
+
+       <div class="hidden items-center gap-5 xl:flex">
+        <a href="#about" class="nav-link text-sm font-semibold">About Us</a>
+        <a href="#vision-values" class="nav-link text-sm font-semibold">Our Values</a>
+        <a href="#commodities" class="nav-link text-sm font-semibold">Commodities</a>
+        <a href="#operations" class="nav-link text-sm font-semibold">Operations</a>
+        <a href="#global-presence" class="nav-link text-sm font-semibold">Global Presence</a>
+        <a href="#sustainability" class="nav-link text-sm font-semibold">Sustainability</a>
+        <a href="#news" class="nav-link text-sm font-semibold">News</a>
+      </div>
+
+       <div class="hidden items-center gap-3 md:flex">
+        <button
+          id="themeToggle"
+          type="button"
+          aria-label="Switch to dark mode"
+          title="Switch to dark mode"
+          class="flex h-10 w-10 items-center justify-center rounded-full border border-gray-200 text-lg transition hover:bg-gray-100 dark:border-white/20 dark:hover:bg-white/10"
+        >
+          <span id="themeIcon">🌙</span>
+        </button>
+
+        <a
+          href="#investment-plans"
+          class="rounded-full bg-vento-green px-5 py-3 text-sm font-bold text-vento-dark transition hover:bg-vento-gold"
+        >
+          Invest With Us
+        </a>
+      </div>
+
+       <div class="flex items-center gap-2 md:hidden">
+        <button
+          id="mobileThemeToggle"
+          type="button"
+          aria-label="Switch to dark mode"
+          title="Switch to dark mode"
+          class="flex h-10 w-10 items-center justify-center rounded-full border border-gray-200 dark:border-white/20"
+        >
+          <span id="mobileThemeIcon">🌙</span>
+        </button>
+
+        <button
+          id="menuToggle"
+          type="button"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          class="flex h-10 w-10 flex-col items-center justify-center gap-1.5 rounded-lg border border-gray-200 dark:border-white/20"
+        >
+          <span class="h-0.5 w-5 rounded bg-vento-dark dark:bg-white"></span>
+          <span class="h-0.5 w-5 rounded bg-vento-dark dark:bg-white"></span>
+          <span class="h-0.5 w-5 rounded bg-vento-dark dark:bg-white"></span>
+        </button>
+      </div>
+
+    </nav>
+
+     <div
+      id="mobileMenu"
+      class="mobile-menu closed absolute left-0 top-full z-50 w-full border-t border-gray-200 bg-white shadow-xl dark:border-white/10 dark:bg-[#102B1B] 2xl:hidden"
+    >
+      <div class="flex flex-col gap-1 px-5 py-5">
+        <a href="#about" class="mobile-link rounded-lg px-4 py-3 font-semibold hover:bg-vento-light hover:text-vento-dark">About Us</a>
+        <a href="#vision-values" class="mobile-link rounded-lg px-4 py-3 font-semibold hover:bg-vento-light hover:text-vento-dark">Vision & Values</a>
+        <a href="#commodities" class="mobile-link rounded-lg px-4 py-3 font-semibold hover:bg-vento-light hover:text-vento-dark">Commodities</a>
+        <a href="#operations" class="mobile-link rounded-lg px-4 py-3 font-semibold hover:bg-vento-light hover:text-vento-dark">Core Operations</a>
+        <a href="#global-presence" class="mobile-link rounded-lg px-4 py-3 font-semibold hover:bg-vento-light hover:text-vento-dark">Global Presence</a>
+        <a href="#sustainability" class="mobile-link rounded-lg px-4 py-3 font-semibold hover:bg-vento-light hover:text-vento-dark">Sustainability</a>
+        <a href="#news" class="mobile-link rounded-lg px-4 py-3 font-semibold hover:bg-vento-light hover:text-vento-dark">News & Insights</a>
+
+        <a
+          href="#investment-plans"
+          class="mobile-link mt-3 rounded-full bg-vento-green px-5 py-3 text-center font-bold text-vento-dark"
+        >
+          Invest With Us
+        </a>
+      </div>
+    </div>
+  </header>
+
+   <section id="home" class="video-fallback relative flex min-h-[680px] items-center overflow-hidden md:min-h-[780px]">
+    <video
+      id="heroVideo"
+      class="absolute inset-0 h-full w-full object-cover"
+      autoplay
+      muted
+      loop
+      playsinline
+      poster="images/mining-hero-poster.jpg"
+    >
+      <source src="image/vento-vid.mp4" type="video/mp4">
+    </video>
+
+    <div class="hero-overlay absolute inset-0"></div>
+
+    <div class="relative z-10 mx-auto w-full max-w-7xl px-5 py-24 lg:px-10">
+
+      <div class="max-w-4xl">
+
+        <div class="mb-7 inline-flex items-center gap-3 rounded-full border border-vento-green/40 bg-black/20 px-5 py-3 backdrop-blur-md">
+          <span class="h-2 w-2 rounded-full bg-vento-green"></span>
+          <span class="text-xs font-bold uppercase tracking-[0.22em] text-vento-green">
+            Vento-Prime | Global Mineral Resources
+          </span>
+        </div>
+
+        <h1 class="font-heading text-4xl font-extrabold leading-tight text-white sm:text-5xl md:text-6xl lg:text-7xl">
+          Powering Resources.
+          <span class="block text-vento-green">Building the Future.</span>
+        </h1>
+
+        <div class="gold-line my-8"></div>
+
+        <p class="max-w-2xl text-base leading-8 text-gray-200 md:text-lg">
+          Driving responsible mineral development, strategic resource management,
+          and global commodity supply through technical excellence, transparent
+          operations and sustainable partnerships.
+        </p>
+
+        <div class="mt-10 flex flex-col gap-4 sm:flex-row">
+
+          <a
+            href="#operations"
+            class="rounded-full bg-vento-green px-8 py-4 text-center font-bold text-vento-dark transition hover:bg-vento-gold"
+          >
+            Explore Our Operations
+          </a>
+
+          <a
+            href="#investment-plans"
+            class="rounded-full border border-white/70 px-8 py-4 text-center font-bold text-white transition hover:border-vento-green hover:bg-vento-green hover:text-vento-dark"
+          >
+            Investment Opportunities
+          </a>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <div class="absolute bottom-0 left-0 h-1 w-full bg-gradient-to-r from-vento-green via-vento-gold to-transparent"></div>
+
+  </section>
+
+   <section id="about" class="section-padding bg-white dark:bg-[#0B1710]">
+
+    <div class="mx-auto grid max-w-7xl items-center gap-14 px-5 lg:grid-cols-2 lg:px-10">
+
+      <div>
+
+        <p class="section-label text-xs font-extrabold uppercase text-vento-deep dark:text-vento-green">
+          ABOUT VENTO-PRIME
+        </p>
+
+        <h2 class="mt-4 font-heading text-3xl font-extrabold leading-tight text-vento-dark dark:text-white md:text-5xl">
+          Advancing Mineral Resources.
+          <span class="text-vento-deep dark:text-vento-green">Connecting Global Markets.</span>
+        </h2>
+
+        <div class="gold-line my-7"></div>
+
+        <p class="mb-5 leading-8 text-gray-600 dark:text-gray-300">
+          Vento-Prime is an international solid minerals mining company
+          specializing in the exploration, extraction, and trading of
+          precious metals and mineral commodities.
+        </p>
+
+        <p class="mb-5 leading-8 text-gray-600 dark:text-gray-300">
+          Driven by technical excellence and disciplined resource management,
+          we operate across the entire mineral value chain—from geological
+          reconnaissance and responsible extraction to beneficiation and
+          global market supply. By combining modern mining engineering with
+          strict regulatory compliance and environmental stewardship, we
+          unlock high-value mineral assets while delivering sustainable
+          economic returns for our stakeholders, international partners,
+          and host communities.
+        </p>
+
+        <p class="leading-8 text-gray-600 dark:text-gray-300">
+          Headquartered in Denmark, Vento Prime maintains a strategic
+          international footprint with regional offices and operations
+          across the United States, Peru, and the Democratic Republic of
+          the Congo (DR Congo). This multi-regional presence enables us
+          to bridge premier mineral-producing jurisdictions with major
+          international commodity markets and industrial end-users.
+        </p>
+
+        <a
+          href="#global-presence"
+          class="mt-8 inline-flex items-center gap-3 font-bold text-vento-deep transition hover:text-vento-green dark:text-vento-green"
+        >
+          Explore Our Global Presence
+          <span>→</span>
+        </a>
+
+      </div>
+
+      <div class="relative">
+
+        <img
+          src="image/about.jfif"
+          alt="Mining and mineral resource development"
+          class="h-[430px] w-full rounded-3xl object-cover shadow-premium"
+        />
+
+        <div class="absolute -bottom-7 -left-3 max-w-xs rounded-2xl bg-vento-dark p-6 text-white shadow-xl md:-left-7">
+
+          <p class="text-sm font-semibold uppercase tracking-widest text-vento-green">
+            Our Commitment
+          </p>
+
+          <p class="mt-3 font-heading text-xl font-bold leading-snug">
+            Responsible Resources. Reliable Global Partnerships.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <section id="vision-values" class="section-padding bg-vento-grey dark:bg-[#101F15]">
+
+    <div class="mx-auto max-w-7xl px-5 lg:px-10">
+
+      <div class="mx-auto mb-16 max-w-3xl text-center">
+
+        <p class="section-label text-xs font-extrabold uppercase text-vento-deep dark:text-vento-green">
+          OUR CORPORATE IDENTITY
+        </p>
+
+        <h2 class="mt-4 font-heading text-3xl font-extrabold text-vento-dark dark:text-white md:text-5xl">
+          What Defines Vento-Prime
+        </h2>
+
+        <p class="mt-5 leading-8 text-gray-600 dark:text-gray-300">
+          Our vision, mission and values shape our approach to mineral
+          development, international partnerships and responsible business.
+        </p>
+
+      </div>
+
+      <div class="green-gradient mb-8 rounded-3xl p-8 text-white shadow-premium md:p-12">
+
+        <p class="section-label text-xs font-extrabold uppercase text-vento-gold">
+          OUR VISION
+        </p>
+
+        <h3 class="mt-5 max-w-4xl font-heading text-2xl font-bold leading-relaxed md:text-4xl">
+          To redefine global mineral supply — as the world's most trusted
+          bridge between premier mineral resources and the industries
+          powering tomorrow's clean energy and technological progress.
+        </h3>
+
+        <div class="gold-line mt-8"></div>
+
+      </div>
+
+      <div class="mb-16 rounded-3xl border border-gray-200 bg-white p-8 shadow-sm dark:border-white/10 dark:bg-[#17271B] md:p-12">
+
+        <p class="section-label text-xs font-extrabold uppercase text-vento-deep dark:text-vento-green">
+          OUR MISSION
+        </p>
+
+        <h3 class="mt-5 max-w-5xl font-heading text-xl font-semibold leading-relaxed text-vento-dark dark:text-white md:text-3xl">
+          To responsibly explore, extract, process, and trade high-grade
+          precious metals and critical mineral commodities—combining
+          disciplined engineering, strict regulatory governance, and
+          transparent supply chains to deliver reliable value for our
+          global partners, stakeholders, and host communities.
+        </h3>
+
+        <div class="gold-line mt-8"></div>
+
+      </div>
+
+      <div class="mb-10 text-center">
+
+        <p class="section-label text-xs font-extrabold uppercase text-vento-deep dark:text-vento-green">
+          THE PRINCIPLES THAT GUIDE US
+        </p>
+
+        <h3 class="mt-4 font-heading text-3xl font-extrabold text-vento-dark dark:text-white md:text-4xl">
+          Our Core Values
+        </h3>
+
+      </div>
+
+      <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+
+        <article class="value-card rounded-2xl border border-gray-200 bg-white p-7 dark:border-white/10 dark:bg-[#17271B]">
+          <span class="text-3xl font-extrabold text-vento-green">01</span>
+          <h4 class="mt-5 font-heading text-lg font-extrabold text-vento-dark dark:text-white">INTEGRITY & TRANSPARENCY</h4>
+          <p class="mt-4 text-sm leading-7 text-gray-600 dark:text-gray-300">
+            Guided by strict European corporate governance standards,
+            we operate with uncompromising honesty, ethical accountability,
+            and full chain-of-custody traceability across every jurisdiction
+            and transaction.
+          </p>
+        </article>
+
+        <article class="value-card rounded-2xl border border-gray-200 bg-white p-7 dark:border-white/10 dark:bg-[#17271B]">
+          <span class="text-3xl font-extrabold text-vento-green">02</span>
+          <h4 class="mt-5 font-heading text-lg font-extrabold text-vento-dark dark:text-white">TECHNICAL & OPERATIONAL EXCELLENCE</h4>
+          <p class="mt-4 text-sm leading-7 text-gray-600 dark:text-gray-300">
+            We apply modern geological science, disciplined mining
+            engineering, and rigorous metallurgical quality control
+            to maximize resource recovery and deliver specification-guaranteed
+            commodities.
+          </p>
+        </article>
+
+        <article class="value-card rounded-2xl border border-gray-200 bg-white p-7 dark:border-white/10 dark:bg-[#17271B]">
+          <span class="text-3xl font-extrabold text-vento-green">03</span>
+          <h4 class="mt-5 font-heading text-lg font-extrabold text-vento-dark dark:text-white">ZERO-HARM SAFETY & ENVIRONMENTAL STEWARDSHIP</h4>
+          <p class="mt-4 text-sm leading-7 text-gray-600 dark:text-gray-300">
+            We protect our people and the ecosystems in which we operate—enforcing
+            strict occupational safety standards, responsible water and
+            tailings management, and progressive land reclamation from day one.
+          </p>
+        </article>
+
+        <article class="value-card rounded-2xl border border-gray-200 bg-white p-7 dark:border-white/10 dark:bg-[#17271B]">
+          <span class="text-3xl font-extrabold text-vento-green">04</span>
+          <h4 class="mt-5 font-heading text-lg font-extrabold text-vento-dark dark:text-white">SHARED COMMUNITY PROSPERITY</h4>
+          <p class="mt-4 text-sm leading-7 text-gray-600 dark:text-gray-300">
+            We believe lasting success requires enduring local partnerships—prioritizing
+            local employment, technical skills transfer, and meaningful
+            infrastructure investment in our host communities.
+          </p>
+        </article>
+
+        <article class="value-card rounded-2xl border border-gray-200 bg-white p-7 dark:border-white/10 dark:bg-[#17271B]">
+          <span class="text-3xl font-extrabold text-vento-green">05</span>
+          <h4 class="mt-5 font-heading text-lg font-extrabold text-vento-dark dark:text-white">GLOBAL RELIABILITY & PARTNERSHIP</h4>
+          <p class="mt-4 text-sm leading-7 text-gray-600 dark:text-gray-300">
+            Connecting premier mineral-producing regions with international
+            refineries and industrial end-users, we honor every commitment
+            with bankable execution, supply consistency, and long-term trust.
+          </p>
+        </article>
+
+        <div class="green-gradient flex flex-col justify-center rounded-2xl p-8 text-white">
+          <p class="text-sm font-bold uppercase tracking-widest text-vento-gold">Our Philosophy</p>
+          <h4 class="mt-4 font-heading text-2xl font-extrabold leading-snug">
+            Building Trust Through Responsible Resource Development.
+          </h4>
+          <div class="gold-line mt-6"></div>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <section id="commodities" class="section-padding bg-white dark:bg-[#0B1710]">
+
+    <div class="mx-auto max-w-7xl px-5 lg:px-10">
+
+      <div class="mx-auto mb-14 max-w-4xl text-center">
+
+        <p class="section-label text-xs font-extrabold uppercase text-vento-deep dark:text-vento-green">
+          VENTO-PRIME
+        </p>
+
+        <h2 class="mt-4 font-heading text-3xl font-extrabold text-vento-dark dark:text-white md:text-5xl">
+          Our Commodities Portfolio
+        </h2>
+
+        <div class="gold-line mx-auto my-7"></div>
+
+        <p class="leading-8 text-gray-600 dark:text-gray-300">
+          Delivering high-grade precious metals and critical energy minerals
+          from premier global geological belts to industrial, refining,
+          and institutional markets.
+        </p>
+
+      </div>
+
+      <div class="green-gradient mb-12 rounded-3xl p-8 text-white md:p-10">
+        <h3 class="font-heading text-2xl font-extrabold text-vento-gold">Portfolio Overview</h3>
+        <p class="mt-5 leading-8 text-gray-100">
+          Vento-prime supplies high-purity precious metals, platinum-group
+          metals, battery-grade energy minerals, and industrial base
+          concentrates engineered to meet rigorous international smelter
+          and refinery benchmarks. All commodities are sourced, processed,
+          and delivered in strict compliance with LBMA / LPPM Responsible
+          Sourcing, OECD Due Diligence Guidance, and ITSCI / RMAP
+          traceability protocols.
+        </p>
+      </div>
+
+      <div class="mb-16">
+
+        <div class="mb-8 flex flex-wrap items-center justify-between gap-4">
+          <div>
+            <p class="section-label text-xs font-extrabold uppercase text-vento-deep dark:text-vento-green">CATEGORY 01</p>
+            <h3 class="mt-2 font-heading text-2xl font-extrabold text-vento-dark dark:text-white md:text-3xl">Precious Metals</h3>
+          </div>
+          <span class="rounded-full bg-vento-light px-5 py-2 text-xs font-bold text-vento-deep dark:bg-[#17271B] dark:text-vento-green">
+            Au · Ag · Pt · Pd · Rh
+          </span>
+        </div>
+
+        <div class="grid gap-6 lg:grid-cols-3">
+
+          <article class="commodity-card overflow-hidden rounded-2xl border border-gray-200 bg-white dark:border-white/10 dark:bg-[#17271B]">
+            <img src="images/gold-bars.jpg" alt="Gold bars" class="h-52 w-full object-cover" onerror="this.src='https://images.unsplash.com/photo-1610375461246-83df859d849d?auto=format&fit=crop&w=900&q=85'" />
+            <div class="p-6">
+              <h4 class="font-heading text-xl font-extrabold text-vento-dark dark:text-white">Gold (Au)</h4>
+              <p class="mt-4 text-sm leading-7 text-gray-600 dark:text-gray-300">
+                Gold Doré bars (85% – 95% Au), alluvial gold, and
+                gravity/flotation concentrates; refined to 99.5% – 99.99%
+                LBMA Good Delivery standard via accredited partner refineries.
+              </p>
+              <div class="mt-5 rounded-xl bg-vento-grey p-4 dark:bg-[#102B1B]">
+                <p class="text-xs font-bold uppercase text-vento-deep dark:text-vento-green">Impurity Limits</p>
+                <p class="mt-2 text-sm leading-6 text-gray-600 dark:text-gray-300">
+                  As less than 0.05%<br>
+                  Hg less than 0.005%<br>
+                  Pb less than 0.5%
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <article class="commodity-card overflow-hidden rounded-2xl border border-gray-200 bg-white dark:border-white/10 dark:bg-[#17271B]">
+            <img src="image/Silver.webp" alt="Silver bullion" class="h-52 w-full object-cover" />
+            <div class="p-6">
+              <h4 class="font-heading text-xl font-extrabold text-vento-dark dark:text-white">Silver (Ag)</h4>
+              <p class="mt-4 text-sm leading-7 text-gray-600 dark:text-gray-300">
+                Refined silver bullion (99.90% – 99.99% Ag, LBMA standard)
+                and silver-rich polymetallic concentrates (1,500 – 4,500 g/t Ag)
+                serving solar energy, electronics, and bullion markets.
+              </p>
+            </div>
+          </article>
+
+          <article class="commodity-card overflow-hidden rounded-2xl border border-gray-200 bg-white dark:border-white/10 dark:bg-[#17271B]">
+            <img src="image/platinum.webp" alt="Platinum metal" class="h-52 w-full object-cover" />
+            <div class="p-6">
+              <h4 class="font-heading text-xl font-extrabold text-vento-dark dark:text-white">Platinum & PGMs</h4>
+              <p class="mt-4 text-sm leading-7 text-gray-600 dark:text-gray-300">
+                Platinum, palladium and rhodium refined sponge/ingots
+                (99.95% Pt / Pd / Rh, LPPM Good Delivery) and PGM flotation
+                concentrates (80 – 250 g/t combined 3E/4E PGMs; Cr2O3 less
+                than 2.5%) for catalytic and clean-hydrogen applications.
+              </p>
+            </div>
+          </article>
+
+        </div>
+
+      </div>
+
+      <div class="mb-16">
+
+        <div class="mb-8">
+          <p class="section-label text-xs font-extrabold uppercase text-vento-deep dark:text-vento-green">CATEGORY 02</p>
+          <h3 class="mt-2 font-heading text-2xl font-extrabold text-vento-dark dark:text-white md:text-3xl">
+            Critical Battery & Energy Transition Minerals
+          </h3>
+        </div>
+
+        <div class="grid gap-6 lg:grid-cols-3">
+
+         
+<article class="commodity-card rounded-2xl border border-gray-200 bg-white p-6 dark:border-white/10 dark:bg-[#17271B]">
+
+  <div class="relative mb-12">
+   <img src="images/cobalt-mineral.jpg" alt="Cobalt mineral" class="mb-5 h-44 w-full rounded-xl object-cover" onerror="this.src='https://images.unsplash.com/photo-1516937941344-00b4e0337589?auto=format&fit=crop&w=900&q=85'" />
+    <div class="absolute -bottom-10 right-5 z-10 h-24 w-24 overflow-hidden rounded-full border-4 border-white shadow-xl dark:border-[#17271B]">
+
+      <img
+        src="image/copper.avif"
+        alt="Copper ore"
+        class="h-full w-full object-cover"
+        onerror="this.src='https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=400&q=85'"
+      />
+
+    </div>
+
+  </div>
+
+  <h4 class="font-heading text-xl font-extrabold text-vento-dark dark:text-white">
+    Copper (Cu)
+  </h4>
+
+  <p class="mt-4 text-sm leading-7 text-gray-600 dark:text-gray-300">
+    LME Grade A Copper Cathodes (99.99% Cu, ASTM B115) and
+    high-grade sulfide/oxide concentrates (25% – 40% Cu;
+    As less than 0.15%; Bi less than 0.03%) powering electrical
+    grids and electric vehicle production.
+  </p>
+
+</article>
+
+
+          <article class="commodity-card rounded-2xl border border-gray-200 bg-white p-6 dark:border-white/10 dark:bg-[#17271B]">
+  <div class="relative mb-12">
+   <img src="images/cobalt-mineral.jpg" alt="Cobalt mineral" class="mb-5 h-44 w-full rounded-xl object-cover" onerror="this.src='https://images.unsplash.com/photo-1516937941344-00b4e0337589?auto=format&fit=crop&w=900&q=85'" />
+    <div class="absolute -bottom-10 right-5 z-10 h-24 w-24 overflow-hidden rounded-full border-4 border-white shadow-xl dark:border-[#17271B]">
+
+      <img
+        src="image/cobalt.jfif"
+        alt="Copper ore"
+        class="h-full w-full object-cover"
+        onerror="this.src='https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=400&q=85'"
+      />
+
+    </div>
+
+  </div>
+            <h4 class="font-heading text-xl font-extrabold text-vento-dark dark:text-white">Cobalt (Co)</h4>
+            <p class="mt-4 text-sm leading-7 text-gray-600 dark:text-gray-300">
+              Cobalt Hydroxide intermediate (30% – 40% Co; Mn less than 3.0%;
+              Mg less than 2.5%; Fe less than 1.5%) and Electrolytic Cobalt
+              Metal (99.80% Co, LME grade) for lithium-ion battery cathodes
+              and aerospace superalloys.
+            </p>
+          </article>
+
+          <article class="commodity-card rounded-2xl border border-gray-200 bg-white p-6 dark:border-white/10 dark:bg-[#17271B]">
+
+  <div class="relative mb-12">
+   <img src="images/cobalt-mineral.jpg" alt="Cobalt mineral" class="mb-5 h-44 w-full rounded-xl object-cover" onerror="this.src='https://images.unsplash.com/photo-1516937941344-00b4e0337589?auto=format&fit=crop&w=900&q=85'" />
+    <div class="absolute -bottom-10 right-5 z-10 h-24 w-24 overflow-hidden rounded-full border-4 border-white shadow-xl dark:border-[#17271B]">
+
+      <img
+        src="image/lu.jfif"
+        alt="Copper ore"
+        class="h-full w-full object-cover"
+        onerror="this.src='https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=400&q=85'"
+      />
+
+    </div>
+
+  </div>
+            <h4 class="font-heading text-xl font-extrabold text-vento-dark dark:text-white">Lithium (Li)</h4>
+            <p class="mt-4 text-sm leading-7 text-gray-600 dark:text-gray-300">
+              Spodumene Concentrate SC6 (5.5% – 6.2% Li2O;
+              Fe2O3 less than 1.2%; Moisture less than 6.0%)
+              and Lithium Carbonate Equivalent (LCE) feedstock
+              for energy storage systems.
+            </p>
+          </article>
+
+        </div>
+
+      </div>
+
+      <div class="mb-16">
+
+        <div class="mb-8">
+          <p class="section-label text-xs font-extrabold uppercase text-vento-deep dark:text-vento-green">CATEGORY 03</p>
+          <h3 class="mt-2 font-heading text-2xl font-extrabold text-vento-dark dark:text-white md:text-3xl">
+            Specialty, Defense & Industrial Base Metals
+          </h3>
+        </div>
+
+        <div class="grid gap-6 lg:grid-cols-3">
+
+          <article class="commodity-card rounded-2xl border border-gray-200 bg-white p-6 dark:border-white/10 dark:bg-[#17271B]">
+            <h4 class="font-heading text-xl font-extrabold text-vento-dark dark:text-white">Tungsten (W)</h4>
+            <p class="mt-4 text-sm leading-7 text-gray-600 dark:text-gray-300">
+              Wolframite and Scheelite concentrates (65% – 72% WO3;
+              Sn less than 0.5%; As less than 0.2%) and Ammonium
+              Paratungstate / APT (88.5% WO3) for hard-metal tooling,
+              aerospace, and defense alloys.
+            </p>
+          </article>
+
+          <article class="commodity-card rounded-2xl border border-gray-200 bg-white p-6 dark:border-white/10 dark:bg-[#17271B]">
+            <h4 class="font-heading text-xl font-extrabold text-vento-dark dark:text-white">Tin & Tantalum (3T Minerals)</h4>
+            <p class="mt-4 text-sm leading-7 text-gray-600 dark:text-gray-300">
+              Cassiterite concentrates (60% – 70% Sn; Radioactivity less
+              than 0.5 Bq/g) and Coltan/Tantalite concentrates
+              (25% – 45% Ta2O5; U3O8 + ThO2 less than 0.10%, Class 7 exempt)
+              for electronics and micro-capacitors.
+            </p>
+          </article>
+
+          <article class="commodity-card rounded-2xl border border-gray-200 bg-white p-6 dark:border-white/10 dark:bg-[#17271B]">
+            <h4 class="font-heading text-xl font-extrabold text-vento-dark dark:text-white">Zinc & Lead</h4>
+            <p class="mt-4 text-sm leading-7 text-gray-600 dark:text-gray-300">
+              Zinc Sulfide Concentrates (50% – 56% Zn; Fe less than 8.0%;
+              Cd less than 0.25%) and Lead Sulfide Concentrates
+              (55% – 68% Pb; Silver credits 1,000 – 3,000 g/t)
+              for galvanized steel infrastructure and industrial batteries.
+            </p>
+          </article>
+
+        </div>
+
+      </div>
+
+      <div class="mb-16">
+
+        <h3 class="mb-7 font-heading text-2xl font-extrabold text-vento-dark dark:text-white">Technical Summary</h3>
+
+        <div class="overflow-x-auto rounded-2xl border border-gray-200 dark:border-white/10">
+
+          <table class="w-full min-w-[850px] text-left text-sm">
+
+            <thead class="bg-vento-dark text-white">
+              <tr>
+                <th class="p-4">Commodity</th>
+                <th class="p-4">Product Form</th>
+                <th class="p-4">Purity / Grade</th>
+                <th class="p-4">Benchmark / Standard</th>
+              </tr>
+            </thead>
+
+            <tbody class="divide-y divide-gray-200 dark:divide-white/10">
+
+              <tr><td class="p-4 font-bold">Gold (Au)</td><td class="p-4">Doré Bars / Refined Bullion</td><td class="p-4">85–95% Doré / 99.99% refined</td><td class="p-4">LBMA Responsible Gold</td></tr>
+              <tr><td class="p-4 font-bold">Silver (Ag)</td><td class="p-4">Bullion / Polymetallic Concentrate</td><td class="p-4">99.90%+ Ag / 1,500–4,500 g/t</td><td class="p-4">LBMA Good Delivery</td></tr>
+              <tr><td class="p-4 font-bold">Platinum / PGMs</td><td class="p-4">Refined Sponge / Concentrate</td><td class="p-4">99.95% Pt, Pd, Rh / 80–250 g/t</td><td class="p-4">LPPM Good Delivery</td></tr>
+              <tr><td class="p-4 font-bold">Copper (Cu)</td><td class="p-4">Cathodes / Concentrates</td><td class="p-4">99.99% Cu / 25–40% Cu</td><td class="p-4">LME Grade A / ASTM B115</td></tr>
+              <tr><td class="p-4 font-bold">Cobalt (Co)</td><td class="p-4">Hydroxide / Electrolytic Metal</td><td class="p-4">30–40% Co / 99.80% Co</td><td class="p-4">RMI / OECD Due Diligence</td></tr>
+              <tr><td class="p-4 font-bold">Lithium (Li)</td><td class="p-4">Spodumene Concentrate (SC6)</td><td class="p-4">5.5–6.2% Li2O</td><td class="p-4">Battery-Grade Feedstock</td></tr>
+              <tr><td class="p-4 font-bold">Tungsten (W)</td><td class="p-4">Wolframite / Scheelite / APT</td><td class="p-4">65–72% WO3 / 88.5% WO3 (APT)</td><td class="p-4">RMAP / Smelter Grade</td></tr>
+              <tr><td class="p-4 font-bold">Tin (Sn)</td><td class="p-4">Cassiterite Concentrate</td><td class="p-4">60–70% Sn</td><td class="p-4">ITSCI / RMAP Certified</td></tr>
+              <tr><td class="p-4 font-bold">Tantalum (Ta)</td><td class="p-4">Coltan Concentrate</td><td class="p-4">25–45% Ta2O5</td><td class="p-4">ITSCI / Class 7 Exempt</td></tr>
+              <tr><td class="p-4 font-bold">Zinc & Lead</td><td class="p-4">Sulfide Concentrates</td><td class="p-4">50–56% Zn / 55–68% Pb</td><td class="p-4">ISO / Smelter Grade</td></tr>
+
+            </tbody>
+
+          </table>
+
+        </div>
+
+      </div>
+
+      <div class="grid gap-8 lg:grid-cols-2">
+
+        <div class="rounded-2xl bg-vento-grey p-7 dark:bg-[#17271B]">
+
+          <h3 class="font-heading text-xl font-extrabold text-vento-dark dark:text-white">Commercial Terms & Buyer Onboarding</h3>
+
+          <div class="mt-6 space-y-6">
+
+            <div>
+              <h4 class="font-bold text-vento-deep dark:text-vento-green">Packaging & Handling</h4>
+              <p class="mt-2 text-sm leading-7 text-gray-600 dark:text-gray-300">
+                1.0–1.5 MT moisture-lined PP jumbo bags (FIBCs) for concentrates;
+                2.0–2.5 MT strapped bundles for cathodes; tamper-evident
+                serialized security cases for precious metals.
+              </p>
+            </div>
+
+            <div>
+              <h4 class="font-bold text-vento-deep dark:text-vento-green">Delivery & Settlement</h4>
+              <p class="mt-2 text-sm leading-7 text-gray-600 dark:text-gray-300">
+                Spot Trial Shipments and Long-Term Off-Take Agreements
+                (12–60 months) indexed to LME, LBMA, LPPM, or Fastmarkets
+                pricing under EXW, FCA, FOB, CIF, or CIP (Incoterms 2020),
+                settled via Irrevocable Documentary Letter of Credit
+                (DLC / SBLC) or Cash Against Documents (CAD).
+              </p>
+            </div>
+
+          </div>
+
+        </div>
+
+        <div class="rounded-2xl border border-gray-200 p-7 dark:border-white/10">
+
+          <h3 class="font-heading text-xl font-extrabold text-vento-dark dark:text-white">Standard Onboarding Workflow</h3>
+
+          <div class="mt-6 space-y-5">
+
+            <div class="flex gap-4">
+              <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-vento-green font-bold text-vento-dark">1</span>
+              <div>
+                <h4 class="font-bold">KYC / AML & Compliance Vetting</h4>
+                <p class="mt-1 text-sm text-gray-600 dark:text-gray-400">Mutual corporate due diligence.</p>
+              </div>
+            </div>
+
+            <div class="flex gap-4">
+              <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-vento-green font-bold text-vento-dark">2</span>
+              <div>
+                <h4 class="font-bold">Technical Spec & Assay Alignment</h4>
+                <p class="mt-1 text-sm text-gray-600 dark:text-gray-400">Review of recent Certificate of Analysis / COA.</p>
+              </div>
+            </div>
+
+            <div class="flex gap-4">
+              <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-vento-green font-bold text-vento-dark">3</span>
+              <div>
+                <h4 class="font-bold">Contract Execution & Financial Instrument</h4>
+                <p class="mt-1 text-sm text-gray-600 dark:text-gray-400">SPA signing and LC issuance.</p>
+              </div>
+            </div>
+
+            <div class="flex gap-4">
+              <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-vento-green font-bold text-vento-dark">4</span>
+              <div>
+                <h4 class="font-bold">Independent Inspection & Dispatch</h4>
+                <p class="mt-1 text-sm text-gray-600 dark:text-gray-400">SGS/AHK verification and port loading.</p>
+              </div>
+            </div>
+
+          </div>
+
+          <p class="mt-6 text-xs text-gray-500 dark:text-gray-400">
+            The remaining onboarding step will be added when its official description is supplied.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+
+  <section id="operations" class="section-padding bg-vento-grey dark:bg-[#101F15]">
+
+    <div class="mx-auto max-w-7xl px-5 lg:px-10">
+
+      <div class="mx-auto mb-14 max-w-4xl text-center">
+        <p class="section-label text-xs font-extrabold uppercase text-vento-deep dark:text-vento-green">HOW WE OPERATE</p>
+        <h2 class="mt-4 font-heading text-3xl font-extrabold text-vento-dark dark:text-white md:text-5xl">Our Core Operations</h2>
+        <div class="gold-line mx-auto my-7"></div>
+        <p class="leading-8 text-gray-600 dark:text-gray-300">
+          Integrating upstream mineral extraction, advanced metallurgical
+          processing, and global supply chain logistics to deliver
+          responsibly sourced commodities to international markets.
+        </p>
+      </div>
+
+      <div class="green-gradient mb-12 rounded-3xl p-8 text-white md:p-10">
+        <h3 class="font-heading text-2xl font-extrabold text-vento-gold">Operational Overview</h3>
+        <p class="mt-5 leading-8 text-gray-100">
+          Vento-prime operates an end-to-end mining, processing, and mineral
+          supply platform engineered for consistency, scale, and full
+          regulatory traceability. By maintaining direct operational
+          oversight from resource extraction through beneficiation and
+          export dispatch, Ventoprime ensures strict adherence to
+          international quality benchmarks, environmental stewardship,
+          and zero-harm safety standards.
+        </p>
+      </div>
+
+      <div class="grid gap-7 md:grid-cols-2">
+
+        <article class="operation-card overflow-hidden rounded-2xl border border-gray-200 bg-white dark:border-white/10 dark:bg-[#17271B]">
+          <img src="image/upstream.webp" alt="Geological exploration and mining" class="h-56 w-full object-cover" />
+          <div class="p-7">
+            <span class="text-sm font-extrabold text-vento-green">01</span>
+            <h3 class="mt-3 font-heading text-xl font-extrabold text-vento-dark dark:text-white">Exploration & Upstream Extraction</h3>
+            <div class="mt-5 space-y-5">
+              <div>
+                <h4 class="font-bold text-vento-deep dark:text-vento-green">Geological Assessment & Resource Development</h4>
+                <p class="mt-2 text-sm leading-7 text-gray-600 dark:text-gray-300">
+                  Systematic geological mapping, diamond core drilling,
+                  and JORC/NI 43-101 compliant resource modeling to
+                  identify high-grade precious metal and critical
+                  mineral deposits.
+                </p>
+              </div>
+              <div>
+                <h4 class="font-bold text-vento-deep dark:text-vento-green">Disciplined Mining Execution</h4>
+                <p class="mt-2 text-sm leading-7 text-gray-600 dark:text-gray-300">
+                  Operating open-pit and underground mining systems
+                  tailored to local orebody geometries, optimizing
+                  recovery rates while minimizing surface disturbance
+                  and waste rock generation.
+                </p>
+              </div>
+              <div>
+                <h4 class="font-bold text-vento-deep dark:text-vento-green">Responsible ASM Integration</h4>
+                <p class="mt-2 text-sm leading-7 text-gray-600 dark:text-gray-300">
+                  Partnering with vetted, licensed cooperatives under
+                  strict OECD Due Diligence and ITSCI traceability
+                  frameworks to formalize supply and uplift local
+                  mining communities.
+                </p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="operation-card overflow-hidden rounded-2xl border border-gray-200 bg-white dark:border-white/10 dark:bg-[#17271B]">
+          <img src="image/mineral.jfif" alt="Mineral processing plant" class="h-56 w-full object-cover"/>
+          <div class="p-7">
+            <span class="text-sm font-extrabold text-vento-green">02</span>
+            <h3 class="mt-3 font-heading text-xl font-extrabold text-vento-dark dark:text-white">Mineral Processing & Beneficiation</h3>
+            <div class="mt-5 space-y-5">
+              <div>
+                <h4 class="font-bold text-vento-deep dark:text-vento-green">Crushing, Milling & Gravity Separation</h4>
+                <p class="mt-2 text-sm leading-7 text-gray-600 dark:text-gray-300">
+                  On-site comminution circuits and centrifugal gravity
+                  concentrators designed to maximize early liberation
+                  of free-milling gold and heavy mineral concentrates.
+                </p>
+              </div>
+              <div>
+                <h4 class="font-bold text-vento-deep dark:text-vento-green">Flotation & Hydrometallurgical Refining</h4>
+                <p class="mt-2 text-sm leading-7 text-gray-600 dark:text-gray-300">
+                  Advanced froth flotation, leaching, and electrowinning
+                  (SX-EW) plants producing smelter-ready concentrates,
+                  high-purity LME Grade A cathodes, and battery-grade
+                  intermediates.
+                </p>
+              </div>
+              <div>
+                <h4 class="font-bold text-vento-deep dark:text-vento-green">Doré Smelting & Assaying</h4>
+                <p class="mt-2 text-sm leading-7 text-gray-600 dark:text-gray-300">
+                  Secure on-site induction smelting to cast serialized
+                  Gold and Silver Doré bars, supported by accredited
+                  in-house metallurgical laboratories for real-time
+                  grade control.
+                </p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="operation-card overflow-hidden rounded-2xl border border-gray-200 bg-white dark:border-white/10 dark:bg-[#17271B]">
+          <img src="images/quality-control.jpg" alt="Mineral quality testing" class="h-56 w-full object-cover" onerror="this.src='https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=1000&q=85'" />
+          <div class="p-7">
+            <span class="text-sm font-extrabold text-vento-green">03</span>
+            <h3 class="mt-3 font-heading text-xl font-extrabold text-vento-dark dark:text-white">Quality Assurance, Traceability & ESG Governance</h3>
+            <div class="mt-5 space-y-5">
+              <div>
+                <h4 class="font-bold text-vento-deep dark:text-vento-green">Chain-of-Custody Integrity</h4>
+                <p class="mt-2 text-sm leading-7 text-gray-600 dark:text-gray-300">
+                  Every lot is tracked from pit to port using digital
+                  tagging, sealed tamper-evident packaging, and documented
+                  mine-of-origin logs compliant with LBMA, LPPM, and
+                  RMAP standards.
+                </p>
+              </div>
+              <div>
+                <h4 class="font-bold text-vento-deep dark:text-vento-green">Independent Third-Party Verification</h4>
+                <p class="mt-2 text-sm leading-7 text-gray-600 dark:text-gray-300">
+                  Pre-shipment weighing, sampling, and moisture
+                  determination (WSMD) conducted by internationally
+                  accredited surveyors (SGS, Alfred H Knight, or
+                  Bureau Veritas) prior to export.
+                </p>
+              </div>
+              <div>
+                <h4 class="font-bold text-vento-deep dark:text-vento-green">Environmental & Social Stewardship</h4>
+                <p class="mt-2 text-sm leading-7 text-gray-600 dark:text-gray-300">
+                  Closed-loop water recycling, dry-stack tailings
+                  management, progressive land reclamation, and direct
+                  investment in host-community infrastructure,
+                  healthcare, and workforce training.
+                </p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="operation-card overflow-hidden rounded-2xl border border-gray-200 bg-white dark:border-white/10 dark:bg-[#17271B]">
+          <img src="images/mineral-logistics.jpg" alt="International mineral logistics" class="h-56 w-full object-cover" onerror="this.src='https://images.unsplash.com/photo-1494412651409-8963ce7935a7?auto=format&fit=crop&w=1000&q=85'" />
+          <div class="p-7">
+            <span class="text-sm font-extrabold text-vento-green">04</span>
+            <h3 class="mt-3 font-heading text-xl font-extrabold text-vento-dark dark:text-white">Logistics, Export & Global Off-Take</h3>
+            <div class="mt-5 space-y-5">
+              <div>
+                <h4 class="font-bold text-vento-deep dark:text-vento-green">Mine-to-Port Corridor Management</h4>
+                <p class="mt-2 text-sm leading-7 text-gray-600 dark:text-gray-300">
+                  Dedicated haulage fleets, bonded regional warehousing,
+                  and containerized freight coordination connecting
+                  inland operations to major deep-water export terminals.
+                </p>
+              </div>
+              <div>
+                <h4 class="font-bold text-vento-deep dark:text-vento-green">Armored High-Value Transit</h4>
+                <p class="mt-2 text-sm leading-7 text-gray-600 dark:text-gray-300">
+                  Door-to-vault armored air and ground logistics via
+                  Brink's, Loomis, or Malca-Amit for doré bullion
+                  and refined platinum-group metals.
+                </p>
+              </div>
+              <div>
+                <h4 class="font-bold text-vento-deep dark:text-vento-green">Structured Global Delivery</h4>
+                <p class="mt-2 text-sm leading-7 text-gray-600 dark:text-gray-300">
+                  Seamless execution of spot and long-term off-take
+                  contracts under FOB, CIF, and CIP terms, backed by
+                  tier-one trade finance and full customs documentation.
+                </p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="mt-16 rounded-3xl bg-vento-dark p-8 text-white md:p-10">
+
+        <div class="mb-10 text-center">
+          <p class="section-label text-xs font-extrabold uppercase text-vento-green">FROM RESOURCE TO MARKET</p>
+          <h3 class="mt-4 font-heading text-2xl font-extrabold md:text-3xl">Operational Value Chain</h3>
+        </div>
+
+        <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
+
+          <div class="rounded-xl border border-white/10 bg-white/5 p-5">
+            <span class="text-3xl font-extrabold text-vento-green">01</span>
+            <h4 class="mt-3 font-bold">Upstream Mining</h4>
+            <p class="mt-3 text-sm leading-6 text-gray-300">Geological exploration, open-pit and underground extraction.</p>
+            <p class="mt-4 text-xs font-bold text-vento-gold">JORC / NI 43-101 · ISO 45001</p>
+          </div>
+
+          <div class="rounded-xl border border-white/10 bg-white/5 p-5">
+            <span class="text-3xl font-extrabold text-vento-green">02</span>
+            <h4 class="mt-3 font-bold">Processing & Refining</h4>
+            <p class="mt-3 text-sm leading-6 text-gray-300">Crushing, gravity/flotation circuits, SX-EW and doré smelting.</p>
+            <p class="mt-4 text-xs font-bold text-vento-gold">LME / LBMA / LPPM</p>
+          </div>
+
+          <div class="rounded-xl border border-white/10 bg-white/5 p-5">
+            <span class="text-3xl font-extrabold text-vento-green">03</span>
+            <h4 class="mt-3 font-bold">Quality & Compliance</h4>
+            <p class="mt-3 text-sm leading-6 text-gray-300">Chain-of-custody tagging, independent sampling and assay.</p>
+            <p class="mt-4 text-xs font-bold text-vento-gold">SGS / AHK · OECD / ITSCI</p>
+          </div>
+
+          <div class="rounded-xl border border-white/10 bg-white/5 p-5">
+            <span class="text-3xl font-extrabold text-vento-green">04</span>
+            <h4 class="mt-3 font-bold">Logistics & Off-Take</h4>
+            <p class="mt-3 text-sm leading-6 text-gray-300">Bonded warehousing, armored transit and port-to-port shipping.</p>
+            <p class="mt-4 text-xs font-bold text-vento-gold">FOB / CIF · LC / SBLC</p>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <section id="global-presence" class="section-padding bg-white dark:bg-[#0B1710]">
+
+    <div class="mx-auto max-w-7xl px-5 lg:px-10">
+
+      <div class="mx-auto mb-14 max-w-4xl text-center">
+        <p class="section-label text-xs font-extrabold uppercase text-vento-deep dark:text-vento-green">OUR INTERNATIONAL NETWORK</p>
+        <h2 class="mt-4 font-heading text-3xl font-extrabold text-vento-dark dark:text-white md:text-5xl">Global Presence</h2>
+        <div class="gold-line mx-auto my-7"></div>
+        <p class="leading-8 text-gray-600 dark:text-gray-300">
+          Vento-Prime maintains a globally integrated footprint that
+          connects European corporate governance and North American
+          commercial markets directly with our core upstream mineral
+          operations in South America and Central Africa.
+        </p>
+        <p class="mt-5 leading-8 text-gray-600 dark:text-gray-300">
+          Headquartered in Denmark and supported by a commercial hub in
+          the United States, our primary exploration, mining, extraction,
+          and beneficiation activities take place across Peru and the
+          Democratic Republic of the Congo (DR Congo)—two of the world's
+          premier mineral-producing jurisdictions.
+        </p>
+      </div>
+
+      <div class="grid gap-7 md:grid-cols-2">
+
+        <article class="location-card overflow-hidden rounded-2xl border border-gray-200 bg-white dark:border-white/10 dark:bg-[#17271B]">
+          <img src="images/denmark.jpg" alt="Denmark" class="h-56 w-full object-cover" onerror="this.src='https://images.unsplash.com/photo-1513622470522-26c3c8a854bc?auto=format&fit=crop&w=1000&q=85'" />
+          <div class="p-7">
+            <span class="text-xs font-extrabold uppercase tracking-widest text-vento-green">01 · Europe</span>
+            <h3 class="mt-3 font-heading text-xl font-extrabold text-vento-dark dark:text-white">Denmark — Global Corporate Headquarters</h3>
+            <p class="mt-4 text-sm leading-7 text-gray-600 dark:text-gray-300">
+              Headquartered in Denmark, Vento-Prime anchors its executive
+              leadership, corporate governance, ESG oversight, and
+              regulatory compliance within one of the world's most
+              transparent business jurisdictions. Our Danish headquarters
+              directs long-term strategic planning and oversees
+              international institutional partnerships.
+            </p>
+          </div>
+        </article>
+
+        <article class="location-card overflow-hidden rounded-2xl border border-gray-200 bg-white dark:border-white/10 dark:bg-[#17271B]">
+          <img src="images/peru.jpg" alt="Peru mining operations" class="h-56 w-full object-cover" onerror="this.src='https://images.unsplash.com/photo-1516937941344-00b4e0337589?auto=format&fit=crop&w=1000&q=85'" />
+          <div class="p-7">
+            <span class="text-xs font-extrabold uppercase tracking-widest text-vento-green">02 · South America</span>
+            <h3 class="mt-3 font-heading text-xl font-extrabold text-vento-dark dark:text-white">Peru — Precious & Polymetallic Mining Operations</h3>
+            <p class="mt-4 text-sm leading-7 text-gray-600 dark:text-gray-300">
+              Peru serves as a core engine of Vento-Prime's precious and
+              base metal production, where our field teams execute active
+              geological exploration, hard-rock and alluvial extraction,
+              and on-site mineral processing across the Andean Metallogenic
+              Belt. From resource drilling and beneficiation plants to
+              Pacific port export logistics, our Peruvian operations drive
+              a substantial share of our gold, silver, copper, and
+              polymetallic output.
+            </p>
+          </div>
+        </article>
+
+        <article class="location-card overflow-hidden rounded-2xl border border-gray-200 bg-white dark:border-white/10 dark:bg-[#17271B]">
+          <img src="image/congo.jfif" alt="Democratic Republic of the Congo" class="h-56 w-full object-cover"/>
+          <div class="p-7">
+            <span class="text-xs font-extrabold uppercase tracking-widest text-vento-green">03 · Central Africa</span>
+            <h3 class="mt-3 font-heading text-xl font-extrabold text-vento-dark dark:text-white">DR Congo — Critical Minerals & Sourcing Operations</h3>
+            <p class="mt-4 text-sm leading-7 text-gray-600 dark:text-gray-300">
+              Positioned across the Central African Copperbelt and
+              Kibaran mineral belts, the DR Congo anchors Vento Prime's
+              critical energy and specialty mineral operations. Our
+              on-ground technical and compliance teams manage active
+              exploration, mineral upgrading, licensed cooperative
+              integration, and strict pit-to-port chain-of-custody
+              verification (ITSCI, RMAP, and OECD) for cobalt, copper,
+              lithium, 3T metals, and gold.
+            </p>
+          </div>
+        </article>
+
+        <article class="location-card overflow-hidden rounded-2xl border border-gray-200 bg-white dark:border-white/10 dark:bg-[#17271B]">
+          <img src="images/united-states.jpg" alt="United States commercial hub" class="h-56 w-full object-cover" onerror="this.src='https://images.unsplash.com/photo-1485738422979-f5c462d49f74?auto=format&fit=crop&w=1000&q=85'" />
+          <div class="p-7">
+            <span class="text-xs font-extrabold uppercase tracking-widest text-vento-green">04 · North America</span>
+            <h3 class="mt-3 font-heading text-xl font-extrabold text-vento-dark dark:text-white">United States — Commercial & Trade Finance Hub</h3>
+            <p class="mt-4 text-sm leading-7 text-gray-600 dark:text-gray-300">
+              Our United States office serves as our primary commercial
+              and financial gateway, managing global off-take structuring,
+              structured trade finance, and client relationships across
+              North America. This hub connects the raw material output
+              from our Peruvian and Congolese operations directly with
+              international refineries, smelters, and industrial end-users.
+            </p>
+          </div>
+        </article>
+
+      </div>
+
+      
+<div class="mt-14 overflow-hidden rounded-3xl 
+            bg-white dark:bg-vento-dark
+            border border-gray-200 dark:border-vento-green/20
+            p-6 text-center shadow-lg
+            transition-colors duration-500 md:p-10">
+
+  <p class="section-label text-xs font-extrabold uppercase text-vento-green">
+    CONNECTING GLOBAL MARKETS
+  </p>
+
+  <h3 class="mt-4 font-heading text-2xl font-extrabold
+             text-gray-900 dark:text-white
+             transition-colors duration-500 md:text-3xl">
+    One Global Network. Four Strategic Locations.
+  </h3>
+
+  <p class="mt-3 text-sm text-gray-600 dark:text-gray-300">
+    Connecting resources, markets and opportunities across continents.
+  </p>
+
+  <div class="mt-8 overflow-hidden rounded-2xl
+              border border-gray-300 dark:border-vento-green/30
+              shadow-xl">
+
+    <iframe
+      src="https://www.google.com/maps?q=Denmark&output=embed"
+      width="100%"
+      height="430"
+      style="border:0;"
+      allowfullscreen
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade"
+      title="Vento Prime Headquarters in Denmark">
+    </iframe>
+
+  </div>
+
+  <div class="mt-6 flex flex-wrap justify-center gap-3">
+
+    <a href="https://www.google.com/maps/search/?api=1&query=Denmark"
+       target="_blank" rel="noopener noreferrer"
+       class="rounded-full border border-vento-green/40
+              px-4 py-2 text-sm
+              text-gray-800 dark:text-white
+              hover:bg-vento-green hover:text-white
+              transition duration-300">
+      Denmark
+    </a>
+
+    <a href="https://www.google.com/maps/search/?api=1&query=United+States"
+       target="_blank" rel="noopener noreferrer"
+       class="rounded-full border border-vento-green/40
+              px-4 py-2 text-sm
+              text-gray-800 dark:text-white
+              hover:bg-vento-green hover:text-white
+              transition duration-300">
+      United States
+    </a>
+
+    <a href="https://www.google.com/maps/search/?api=1&query=Peru"
+       target="_blank" rel="noopener noreferrer"
+       class="rounded-full border border-vento-green/40
+              px-4 py-2 text-sm
+              text-gray-800 dark:text-white
+              hover:bg-vento-green hover:text-white
+              transition duration-300">
+      Peru
+    </a>
+
+    <a href="https://www.google.com/maps/search/?api=1&query=Democratic+Republic+of+the+Congo"
+       target="_blank" rel="noopener noreferrer"
+       class="rounded-full border border-vento-green/40
+              px-4 py-2 text-sm
+              text-gray-800 dark:text-white
+              hover:bg-vento-green hover:text-white
+              transition duration-300">
+      DR Congo
+    </a>
+
+  </div>
+
+  <p class="mt-6 text-sm text-gray-600 dark:text-gray-400
+            transition-colors duration-500">
+    Headquartered in Denmark, with a growing international presence.
+  </p>
+
+</div>
+
+    </div>
+
+  </section>
+
+
+  <section id="sustainability" class="section-padding bg-vento-grey dark:bg-[#101F15]">
+
+    <div class="mx-auto max-w-7xl px-5 lg:px-10">
+
+      <div class="mx-auto mb-14 max-w-4xl text-center">
+        <p class="section-label text-xs font-extrabold uppercase text-vento-deep dark:text-vento-green">RESPONSIBLE RESOURCE DEVELOPMENT</p>
+        <h2 class="mt-4 font-heading text-3xl font-extrabold text-vento-dark dark:text-white md:text-5xl">Sustainability</h2>
+        <div class="gold-line mx-auto my-7"></div>
+        <p class="text-left leading-8 text-gray-600 dark:text-gray-300">
+          At Vento-Prime, responsible mining and ethical resource stewardship
+          are central to how we operate. Anchored by European governance
+          standards at our corporate headquarters in Denmark and supported
+          by our commercial hub in the United States, our sustainability
+          framework guides every phase of our primary mining, extraction,
+          and processing operations across Peru and the Democratic Republic
+          of the Congo (DR Congo).
+        </p>
+        <p class="mt-5 text-left leading-8 text-gray-600 dark:text-gray-300">
+          By integrating disciplined environmental management, zero-harm
+          safety protocols, and transparent supply chain governance, we
+          protect surrounding ecosystems while delivering lasting economic
+          and social value for our host communities, global partners,
+          and stakeholders.
+        </p>
+      </div>
+
+      <div class="grid gap-7 lg:grid-cols-3">
+
+        <article class="overflow-hidden rounded-2xl border border-gray-200 bg-white dark:border-white/10 dark:bg-[#17271B]">
+          <img src="images/environmental-stewardship.jpg" alt="Environmental protection" class="h-52 w-full object-cover" onerror="this.src='https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=900&q=85'" />
+          <div class="p-7">
+            <span class="text-xs font-extrabold uppercase tracking-widest text-vento-green">PILLAR 01</span>
+            <h3 class="mt-3 font-heading text-xl font-extrabold text-vento-dark dark:text-white">Environmental Stewardship</h3>
+            <p class="mt-4 text-sm leading-7 text-gray-600 dark:text-gray-300">
+              We actively minimize our ecological footprint across all
+              exploration, extraction, and beneficiation sites.
+            </p>
+            <div class="mt-6 space-y-5 text-sm">
+              <div>
+                <h4 class="font-bold text-vento-deep dark:text-vento-green">Responsible Water Management</h4>
+                <p class="mt-2 leading-7 text-gray-600 dark:text-gray-300">
+                  Operating closed-loop water recycling systems, strict
+                  runoff controls, and continuous water-quality monitoring
+                  to protect local watersheds across sensitive Andean
+                  and Central African ecosystems.
+                </p>
+              </div>
+              <div>
+                <h4 class="font-bold text-vento-deep dark:text-vento-green">Clean Processing & Tailings Safety</h4>
+                <p class="mt-2 leading-7 text-gray-600 dark:text-gray-300">
+                  Utilizing mercury-free recovery methods, non-toxic
+                  gravity and flotation circuits, and engineered
+                  dry-stack tailings storage to safeguard surrounding
+                  soils and biodiversity.
+                </p>
+              </div>
+              <div>
+                <h4 class="font-bold text-vento-deep dark:text-vento-green">Energy Efficiency & Emissions Control</h4>
+                <p class="mt-2 leading-7 text-gray-600 dark:text-gray-300">
+                  Deploying high-efficiency metallurgical equipment and
+                  integrating renewable and hybrid power solutions
+                  to reduce operational carbon intensity.
+                </p>
+              </div>
+              <div>
+                <h4 class="font-bold text-vento-deep dark:text-vento-green">Progressive Land Reclamation</h4>
+                <p class="mt-2 leading-7 text-gray-600 dark:text-gray-300">
+                  Executing concurrent rehabilitation, topsoil
+                  preservation, and native reforestation programs
+                  throughout the mine lifecycle.
+                </p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="overflow-hidden rounded-2xl border border-gray-200 bg-white dark:border-white/10 dark:bg-[#17271B]">
+          <img src="images/community-development.jpg" alt="Community partnerships" class="h-52 w-full object-cover" onerror="this.src='https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=900&q=85'" />
+          <div class="p-7">
+            <span class="text-xs font-extrabold uppercase tracking-widest text-vento-green">PILLAR 02</span>
+            <h3 class="mt-3 font-heading text-xl font-extrabold text-vento-dark dark:text-white">Social Responsibility & Community Partnerships</h3>
+            <p class="mt-4 text-sm leading-7 text-gray-600 dark:text-gray-300">
+              Our long-term operational success is built on shared
+              prosperity and enduring partnerships in the regions
+              where we operate.
+            </p>
+            <div class="mt-6 space-y-5 text-sm">
+              <div>
+                <h4 class="font-bold text-vento-deep dark:text-vento-green">Zero-Harm Workplace Safety</h4>
+                <p class="mt-2 leading-7 text-gray-600 dark:text-gray-300">
+                  Enforcing strict occupational health and safety
+                  standards aligned with ISO 45001, backed by continuous
+                  technical training, protective equipment, and emergency
+                  response systems for all employees and contractors.
+                </p>
+              </div>
+              <div>
+                <h4 class="font-bold text-vento-deep dark:text-vento-green">Local Hiring & Skills Development</h4>
+                <p class="mt-2 leading-7 text-gray-600 dark:text-gray-300">
+                  Prioritizing local recruitment, technical training,
+                  and procurement from regional suppliers so economic
+                  benefits remain within host communities.
+                </p>
+              </div>
+              <div>
+                <h4 class="font-bold text-vento-deep dark:text-vento-green">Community Infrastructure & Well-Being</h4>
+                <p class="mt-2 leading-7 text-gray-600 dark:text-gray-300">
+                  Investing directly in clean water access, primary
+                  healthcare clinics, education initiatives, and
+                  sustainable local livelihoods tailored to community needs.
+                </p>
+              </div>
+              <div>
+                <h4 class="font-bold text-vento-deep dark:text-vento-green">Human Rights & Ethical ASM Integration</h4>
+                <p class="mt-2 leading-7 text-gray-600 dark:text-gray-300">
+                  Upholding the UN Guiding Principles on Business and
+                  Human Rights, maintaining zero tolerance for child
+                  or forced labor, and supporting formalized, conflict-free
+                  Artisanal and Small-Scale Mining (ASM) cooperatives
+                  through accredited traceability programs.
+                </p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="overflow-hidden rounded-2xl border border-gray-200 bg-white dark:border-white/10 dark:bg-[#17271B]">
+          <img src="images/corporate-governance.jpg" alt="Corporate governance and supply chain" class="h-52 w-full object-cover" onerror="this.src='https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=900&q=85'" />
+          <div class="p-7">
+            <span class="text-xs font-extrabold uppercase tracking-widest text-vento-green">PILLAR 03</span>
+            <h3 class="mt-3 font-heading text-xl font-extrabold text-vento-dark dark:text-white">Corporate Governance & Supply Chain Integrity</h3>
+            <p class="mt-4 text-sm leading-7 text-gray-600 dark:text-gray-300">
+              Vento-Prime enforces strict transparency, anti-corruption,
+              and chain-of-custody accountability across every jurisdiction.
+            </p>
+            <div class="mt-6 space-y-5 text-sm">
+              <div>
+                <h4 class="font-bold text-vento-deep dark:text-vento-green">Pit-to-Port Traceability</h4>
+                <p class="mt-2 leading-7 text-gray-600 dark:text-gray-300">
+                  Operating rigorous digital lot tracking, sealed
+                  tamper-evident packaging, and documented mine-of-origin
+                  logs compliant with OECD Due Diligence Guidance,
+                  LBMA and LPPM Responsible Sourcing, and ITSCI / RMAP standards.
+                </p>
+              </div>
+              <div>
+                <h4 class="font-bold text-vento-deep dark:text-vento-green">Zero-Tolerance Ethics & Compliance</h4>
+                <p class="mt-2 leading-7 text-gray-600 dark:text-gray-300">
+                  Enforcing strict adherence to international anti-bribery
+                  and anti-money laundering regulations across our offices
+                  in Denmark, Peru, the DR Congo, and the United States.
+                </p>
+              </div>
+              <div>
+                <h4 class="font-bold text-vento-deep dark:text-vento-green">Independent Third-Party Audits</h4>
+                <p class="mt-2 leading-7 text-gray-600 dark:text-gray-300">
+                  Subjecting our mineral supply chains, metallurgical
+                  assays, and ESG performance to regular verification
+                  by accredited international auditors.
+                </p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <section id="investment-plans" class="section-padding bg-white dark:bg-[#0B1710]">
+
+    <div class="mx-auto max-w-7xl px-5 lg:px-10">
+
+      <div class="mx-auto max-w-4xl text-center">
+        <p class="section-label text-xs font-extrabold uppercase text-vento-deep dark:text-vento-green">INVESTMENT & PARTNERSHIPS</p>
+        <h2 class="mt-4 font-heading text-3xl font-extrabold text-vento-dark dark:text-white md:text-5xl">Investment Opportunities</h2>
+        <div class="gold-line mx-auto my-7"></div>
+        <p class="leading-8 text-gray-600 dark:text-gray-300">
+          Vento-Prime welcomes enquiries from qualified investors,
+          institutional partners and commercial organizations interested
+          in responsible mineral development and international commodity
+          opportunities.
+        </p>
+      </div>
+
+      <div class="mt-12 grid gap-8 lg:grid-cols-2">
+
+        <div class="green-gradient rounded-3xl p-8 text-white md:p-10">
+          <p class="text-xs font-bold uppercase tracking-widest text-vento-gold">BUILDING STRATEGIC PARTNERSHIPS</p>
+          <h3 class="mt-5 font-heading text-2xl font-extrabold leading-snug md:text-3xl">
+            Explore Opportunities Across the Global Mineral Value Chain.
+          </h3>
+          <p class="mt-5 leading-8 text-gray-200">
+            Our business interests span mineral exploration, extraction,
+            processing, commodity trading and international supply.
+            We welcome discussions with organizations seeking potential
+            commercial and strategic partnerships.
+          </p>
+          <a href="#contact" class="mt-8 inline-flex rounded-full bg-vento-green px-7 py-4 font-bold text-vento-dark transition hover:bg-vento-gold">
+            Discuss an Opportunity
+          </a>
+        </div>
+
+        <div class="rounded-3xl border border-gray-200 bg-vento-grey p-8 dark:border-white/10 dark:bg-[#17271B] md:p-10">
+          <h3 class="font-heading text-2xl font-extrabold text-vento-dark dark:text-white">Commercial Enquiries</h3>
+          <p class="mt-4 leading-8 text-gray-600 dark:text-gray-300">
+            Contact our corporate team to discuss potential investment
+            structures, strategic partnerships, commodity supply
+            arrangements and commercial requirements.
+          </p>
+          <div class="mt-7 space-y-4">
+            <div class="flex items-start gap-3"><span class="text-xl text-vento-deep dark:text-vento-green">✓</span><p class="text-sm text-gray-600 dark:text-gray-300">Strategic mineral development discussions.</p></div>
+            <div class="flex items-start gap-3"><span class="text-xl text-vento-deep dark:text-vento-green">✓</span><p class="text-sm text-gray-600 dark:text-gray-300">Commercial and institutional partnerships.</p></div>
+            <div class="flex items-start gap-3"><span class="text-xl text-vento-deep dark:text-vento-green">✓</span><p class="text-sm text-gray-600 dark:text-gray-300">Mineral supply and off-take enquiries.</p></div>
+            <div class="flex items-start gap-3"><span class="text-xl text-vento-deep dark:text-vento-green">✓</span><p class="text-sm text-gray-600 dark:text-gray-300">International business development.</p></div>
+          </div>
+        </div>
+
+      </div>
+
+      <p class="mx-auto mt-8 max-w-4xl text-center text-xs leading-6 text-gray-500 dark:text-gray-400">
+        Investment discussions are subject to due diligence, applicable
+        regulatory requirements, formal documentation and agreed commercial
+        terms. No investment return or capital protection is promised or
+        implied by this enquiry section.
+      </p>
+
+    </div>
+
+  </section>
+
+
+  <section id="news" class="section-padding bg-vento-grey dark:bg-[#101F15]">
+
+    <div class="mx-auto max-w-7xl px-5 lg:px-10">
+
+      <div class="mb-12 text-center">
+        <p class="section-label text-xs font-extrabold uppercase text-vento-deep dark:text-vento-green">COMPANY UPDATES</p>
+        <h2 class="mt-4 font-heading text-3xl font-extrabold text-vento-dark dark:text-white md:text-5xl">News & Insights</h2>
+        <div class="gold-line mx-auto my-7"></div>
+        <p class="mx-auto max-w-2xl leading-8 text-gray-600 dark:text-gray-300">
+          Corporate announcements, strategic developments and insights
+          into the global mineral commodities industry.
+        </p>
+      </div>
+
+      <article class="overflow-hidden rounded-3xl bg-vento-dark shadow-premium">
+
+        <div class="grid lg:grid-cols-2">
+
+          <div class="min-h-[320px]">
+            <img src="image/mining.webp" alt="Mining expansion in Australia and Chile" class="h-full min-h-[320px] w-full object-cover"/>
+          </div>
+
+          <div class="p-7 text-white md:p-10 lg:p-12">
+
+            <div class="flex flex-wrap items-center gap-3">
+              <span class="rounded-full bg-vento-green px-4 py-2 text-xs font-extrabold text-vento-dark">LATEST CORPORATE ANNOUNCEMENT</span>
+              <span class="text-xs font-bold text-vento-gold">2027 EXPANSION</span>
+            </div>
+
+            <h3 class="mt-7 font-heading text-2xl font-extrabold leading-tight md:text-3xl">
+              Vento-Prime Targets 2027 Expansion into Australia and Chile
+              to Unlock New Critical Minerals
+            </h3>
+
+            <p class="mt-4 text-xs font-bold uppercase tracking-widest text-vento-gold">Copenhagen, Denmark</p>
+
+            <p class="mt-6 leading-8 text-gray-300">
+              Vento-Prime has unveiled its strategic expansion outlook
+              for 2027 into Australia and Chile—two of the world's premier
+              tier-one mining jurisdictions.
+            </p>
+
+            <p class="mt-4 leading-8 text-gray-300">
+              The planned expansion is designed to diversify the company's
+              commodity portfolio into new industrial and technological
+              commodities, including rare earth elements, nickel,
+              molybdenum, rhenium, iodine, high-purity iron ore and vanadium.
+            </p>
+
+            <button id="readNewsButton" type="button" class="mt-8 rounded-full bg-vento-green px-7 py-4 font-bold text-vento-dark transition hover:bg-vento-gold">
+              Read Full Announcement →
+            </button>
+
+          </div>
+
+        </div>
+
+      </article>
+
+      <article id="fullNewsArticle" class="mt-8 hidden rounded-3xl border border-gray-200 bg-white p-7 dark:border-white/10 dark:bg-[#17271B] md:p-10">
+
+        <div class="mx-auto max-w-5xl">
+
+          <p class="section-label text-xs font-extrabold uppercase text-vento-deep dark:text-vento-green">LATEST CORPORATE ANNOUNCEMENT</p>
+
+          <h3 class="mt-4 font-heading text-2xl font-extrabold leading-tight text-vento-dark dark:text-white md:text-4xl">
+            Vento-Prime Targets 2027 Expansion into Australia and Chile
+            to Unlock New Critical Minerals
+          </h3>
+
+          <p class="mt-4 text-xs font-bold uppercase tracking-widest text-vento-deep dark:text-vento-green">COPENHAGEN, DENMARK</p>
+
+          <div class="mt-8 space-y-6 text-sm leading-8 text-gray-600 dark:text-gray-300">
+
+            <p>
+              Vento-Prime has unveiled its strategic expansion outlook
+              for 2027 into Australia and Chile—two of the world's premier
+              tier-one mining jurisdictions. Unlike Vento Prime's existing
+              operations in Peru and the Democratic Republic of the Congo
+              (DR Congo), which center on precious metals, platinum-group
+              metals, copper, cobalt, lithium, 3T minerals, zinc, and lead,
+              this 2027 expansion is purpose-built to diversify the company
+              into an entirely new class of high-demand industrial and
+              technological commodities.
+            </p>
+
+            <p>
+              By entering Australia and Chile in 2027, Vento Prime will
+              broaden its product portfolio beyond its current base—capturing
+              high-growth global demand across advanced manufacturing,
+              clean energy magnets, aerospace alloys, healthcare,
+              and green steel production.
+            </p>
+
+            <h4 class="pt-4 font-heading text-xl font-extrabold text-vento-dark dark:text-white">
+              WHY AUSTRALIA AND CHILE FOR NEW COMMODITY EXPANSION?
+            </h4>
+
+            <p>
+              Australia and Chile possess massive, globally dominant
+              reserves of specialized minerals that complement, rather
+              than duplicate, Vento Prime's existing commodity suite.
+            </p>
+
+            <h4 class="font-heading text-lg font-extrabold text-vento-dark dark:text-white">
+              1. Australia: Unlocking Rare Earth Elements, High-Purity
+              Iron Ore, and Class-1 Nickel
+            </h4>
+
+            <p>
+              According to U.S. Geological Survey (USGS) data, Australia
+              holds the world's third-largest Rare Earth Element (REE)
+              reserves at 6.3 million metric tons of rare-earth oxide
+              equivalent (roughly 8.4% of the 75-million-ton global total)
+              and ranks among the top global producers at 29,000 metric
+              tons annually. Australia also commands approximately 29%
+              of the world's Iron Ore reserves—accounting for 38% of
+              global iron content production and 53% of global seaborne
+              exports—alongside major Class-1 Nickel sulfide deposits
+              and top-five global Vanadium resources. Expanding into
+              Australia gives Vento Prime direct access to critical
+              non-Chinese rare earth supply chains and next-generation
+              battery and green-steel feedstocks.
+            </p>
+
+            <h4 class="font-heading text-lg font-extrabold text-vento-dark dark:text-white">
+              2. Chile: Securing Global Dominance in Iodine, Rhenium,
+              and Molybdenum
+            </h4>
+
+            <p>
+              Beyond its renowned copper belts, USGS figures confirm
+              that Chile is the world's #1 producer of Iodine—supplying
+              roughly 66% to 68% of global output (23,000 metric tons
+              annually) backed by 750,000 metric tons in reserves.
+              Chile also ranks #1 globally in Rhenium production,
+              generating 37% of world supply (30,000 kilograms annually),
+              and ranks #2 worldwide in Molybdenum production at
+              42,000 metric tons per year (16% of global supply,
+              supported by 2.6 million metric tons in reserves).
+              Entering Chile allows Vento Prime to capture dominant
+              positions in specialized industrial, medical, and
+              aerospace metals while leveraging operational synergies
+              alongside its established Peruvian teams.
+            </p>
+
+            <h4 class="pt-4 font-heading text-xl font-extrabold text-vento-dark dark:text-white">
+              NEW COMMODITIES & THEIR VITAL IMPORTANCE IN MODERN SOCIETY
+            </h4>
+
+            <p>
+              The new mineral commodities targeted through Vento Prime's
+              2027 expansion are foundational to modern civilization,
+              high-tech defense, healthcare, and industrial decarbonization.
+            </p>
+
+            <ul class="list-disc space-y-4 pl-6">
+              <li>
+                <strong>Rare Earth Elements — REEs (Neodymium, Praseodymium,
+                Dysprosium):</strong>
+                With global mine output reaching 390,000 metric tons
+                annually, REEs are the essential building blocks for
+                ultra-strong permanent magnets used in electric vehicle
+                (EV) traction motors, offshore wind turbines, robotics,
+                smartphones, and precision aerospace and defense systems.
+              </li>
+              <li>
+                <strong>Class-1 Nickel (Ni):</strong>
+                A critical component in high-energy-density EV battery
+                cathodes that extend driving range, as well as
+                corrosion-resistant stainless steel and industrial
+                chemical processing equipment.
+              </li>
+              <li>
+                <strong>Molybdenum (Mo) & Rhenium (Re):</strong>
+                Out of roughly 260,000 metric tons of global molybdenum
+                output and just 81,000 kilograms of annual rhenium
+                production, more than 80% of rhenium is consumed in
+                high-temperature superalloys for jet aircraft turbine
+                blades. Together, Mo and Re are indispensable for
+                ultra-high-strength structural steel, offshore energy
+                pipelines, and petrochemical refining catalysts.
+              </li>
+              <li>
+                <strong>Iodine (I):</strong>
+                A vital industrial and healthcare mineral used in
+                medical X-ray contrast media, pharmaceutical manufacturing,
+                LCD/LED optical polarizing films, and high-efficiency
+                industrial catalysts.
+              </li>
+              <li>
+                <strong>High-Purity Iron Ore (Fe) & Vanadium (V):</strong>
+                Essential for low-emission green steelmaking
+                (Direct Reduced Iron) and utility-scale Vanadium
+                Redox Flow Batteries (VRFBs) that stabilize renewable
+                power grids.
+              </li>
+            </ul>
+
+            <h4 class="pt-4 font-heading text-xl font-extrabold text-vento-dark dark:text-white">
+              STRATEGIC VALUE TO VENTO-PRIME AND THE GLOBAL ECONOMY
+            </h4>
+
+            <p>
+              Expanding into these new mineral verticals in 2027 creates
+              powerful long-term advantages for Vento Prime, its off-take
+              partners, and global supply chains.
+            </p>
+
+            <ul class="list-disc space-y-4 pl-6">
+              <li>
+                <strong>Portfolio Diversification & Revenue Resilience:</strong>
+                Adding Rare Earths, Nickel, Molybdenum, Rhenium, Iodine,
+                and High-Purity Iron Ore insulates Vento Prime from
+                single-commodity price cycles and opens doors to entirely
+                new end-user industries—including magnet manufacturers,
+                specialty steelmakers, aerospace primes, and
+                pharmaceutical producers.
+              </li>
+              <li>
+                <strong>Strengthening Global Supply Chain Security:</strong>
+                With single nations currently controlling nearly 70%
+                of global rare earth mining, Western and Asian manufacturers
+                face urgent supply concentration risks. Vento Prime's
+                entry into stable, transparent jurisdictions like
+                Australia and Chile delivers reliable, ESG-compliant
+                supply to help close global structural deficits.
+              </li>
+              <li>
+                <strong>Driving Technological & Industrial Progress:</strong>
+                From enabling longer-range electric vehicles and
+                utility-scale grid storage to supporting life-saving
+                medical diagnostics and low-carbon construction,
+                these minerals directly power the next era of global
+                human development.
+              </li>
+            </ul>
+
+            <h4 class="pt-4 font-heading text-xl font-extrabold text-vento-dark dark:text-white">
+              THE ROAD TO 2027 — MORE DETAILS TO FOLLOW
+            </h4>
+
+            <p>
+              Vento-Prime's executive, technical, and legal teams are
+              currently advancing all foundational groundwork—including
+              geological due diligence, regulatory frameworks, and
+              strategic joint-venture structuring—to ensure a seamless
+              launch in 2027.
+            </p>
+
+            <p>
+              While specific project milestones and off-take allocations
+              remain under active review and structuring, Vento Prime
+              confirms that formal entry into both Australia and Chile
+              will take place in 2027. Full operational details, project
+              timelines, and partnership updates will be officially
+              communicated to our stakeholders, partners, and the
+              general public once all agreements are concluded.
+              In the meantime, interested parties are invited to contact
+              our corporate desk for more details.
+            </p>
+
+          </div>
+
+          <button id="closeNewsButton" type="button" class="mt-10 rounded-full border border-vento-deep px-7 py-3 font-bold text-vento-deep transition hover:bg-vento-deep hover:text-white dark:border-vento-green dark:text-vento-green">
+            Close Announcement
+          </button>
+
+        </div>
+
+      </article>
+
+    </div>
+
+  </section>
+
+
+  <section id="contact" class="section-padding bg-white dark:bg-[#0B1710]">
+
+    <div class="mx-auto max-w-7xl px-5 lg:px-10">
+
+      <div class="green-gradient overflow-hidden rounded-3xl p-8 text-center text-white shadow-premium md:p-16">
+
+        <p class="section-label text-xs font-extrabold uppercase text-vento-gold">CONNECT WITH VENTO PRIME</p>
+
+        <h2 class="mx-auto mt-5 max-w-4xl font-heading text-3xl font-extrabold leading-tight md:text-5xl">
+          Building Global Partnerships Through Mineral Resources.
+        </h2>
+
+        <p class="mx-auto mt-6 max-w-2xl leading-8 text-gray-200">
+          We welcome enquiries from commercial buyers, industrial
+          manufacturers, suppliers, investors, strategic partners
+          and organizations interested in Vento-Prime's activities.
+        </p>
+
+        <div class="mt-9 flex flex-col justify-center gap-4 sm:flex-row">
+
+          <a href="mailto:contact@ventoprime.com" class="rounded-full bg-vento-green px-8 py-4 font-bold text-vento-dark transition hover:bg-vento-gold">
+            Contact Our Corporate Desk
+          </a>
+
+          <a href="#commodities" class="rounded-full border border-white/60 px-8 py-4 font-bold text-white transition hover:bg-white hover:text-vento-dark">
+            Explore Our Commodities
+          </a>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <footer class="bg-[#0B1D11] text-white">
+
+    <div class="mx-auto max-w-7xl px-5 py-16 lg:px-10">
+
+      <div class="grid gap-12 md:grid-cols-2 lg:grid-cols-4">
+
+        <div>
+          <a href="#home" class="inline-flex items-center gap-3">
+            
+<a href="#home" class="flex shrink-0 items-center gap-3">
+  <img
+    src="image/logo.png"
+    alt="Vento-Prime Logo"
+    class="h-14 w-auto object-contain"
+  />
+</a>
+
+          </a>
+          <p class="mt-6 text-sm leading-7 text-gray-400">
+            Advancing value through precious metals and mineral commodities.
+            Connecting mineral resources with global commercial and
+            industrial opportunities.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="font-heading text-lg font-extrabold text-vento-green">Quick Links</h4>
+          <ul class="mt-6 space-y-4 text-sm text-gray-300">
+            <li><a href="#about" class="hover:text-vento-green">About Us</a></li>
+            <li><a href="#vision-values" class="hover:text-vento-green">Vision & Values</a></li>
+            <li><a href="#commodities" class="hover:text-vento-green">Commodities</a></li>
+            <li><a href="#operations" class="hover:text-vento-green">Core Operations</a></li>
+            <li><a href="#global-presence" class="hover:text-vento-green">Global Presence</a></li>
+            <li><a href="#sustainability" class="hover:text-vento-green">Sustainability</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="font-heading text-lg font-extrabold text-vento-green">Explore</h4>
+          <ul class="mt-6 space-y-4 text-sm text-gray-300">
+            <li><a href="#investment-plans" class="hover:text-vento-green">Investment Opportunities</a></li>
+            <li><a href="#news" class="hover:text-vento-green">News & Insights</a></li>
+            <li><a href="#contact" class="hover:text-vento-green">Contact Us</a></li>
+            <li><a href="#home" class="hover:text-vento-green">Back to Top</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="font-heading text-lg font-extrabold text-vento-green">Corporate Contact</h4>
+          <div class="mt-6 space-y-4 text-sm text-gray-300">
+            <p><span class="font-bold text-white">Headquarters:</span><br>Denmark</p>
+            <p><span class="font-bold text-white">Commercial Hub:</span><br>United States</p>
+            <p>
+              <span class="font-bold text-white">Email:</span><br>
+              <a href="mailto:contact@ventoprime.com" class="break-all hover:text-vento-green">Vento-prime@gmail.com</a>
+            </p>
+            <p>
+              <span class="font-bold text-white">Phone Number:</span><br>
+              <a href="mailto:contact@ventoprime.com" class="break-all hover:text-vento-green">08011111111</a>
+            </p>
+          </div>
+        </div>
+
+        
+
+
+      </div>
+
+      <div class="mt-14 border-t border-white/10 pt-7">
+        <div class="flex flex-col justify-between gap-5 text-xs text-gray-400 md:flex-row md:items-center">
+          <p>© <span id="currentYear"></span> Vento-Prime. All Rights Reserved.</p>
+          <p>Responsible Resources. Global Partnerships. Sustainable Progress.</p>
+        </div>
+      </div>
+
+    </div>
+
+  </footer>
+
+
+<a
+  href="https://wa.me/2348011111111"
+  rel="noopener noreferrer"
+  aria-label="Chat with us on WhatsApp"
+  class="whatsapp-float fixed bottom-6 right-6 z-50 flex h-14 w-14 items-center justify-center rounded-full bg-[#25D366] text-white shadow-lg transition duration-300 hover:scale-110 hover:bg-[#1DA851]"
+>
+  <i class="fa-brands fa-whatsapp text-3xl"></i>
+</a>
+
+  <script>
+    const themeToggle = document.getElementById("themeToggle");
+    const mobileThemeToggle = document.getElementById("mobileThemeToggle");
+    const themeIcon = document.getElementById("themeIcon");
+    const mobileThemeIcon = document.getElementById("mobileThemeIcon");
+
+    function getSavedTheme() {
+      try {
+        return localStorage.getItem("vento-prime-theme") || "light";
+      } catch (error) {
+        return "light";
+      }
+    }
+
+    function applyTheme(theme) {
+      const isDark = theme === "dark";
+
+      document.documentElement.classList.toggle("dark", isDark);
+
+      try {
+        localStorage.setItem("vento-prime-theme", isDark ? "dark" : "light");
+      } catch (error) {
+        console.warn("Unable to save theme preference.");
+      }
+
+      if (themeIcon) themeIcon.textContent = isDark ? "☀️" : "🌙";
+      if (mobileThemeIcon) mobileThemeIcon.textContent = isDark ? "☀️" : "🌙";
+
+      const label = isDark ? "Switch to light mode" : "Switch to dark mode";
+      if (themeToggle) {
+        themeToggle.setAttribute("aria-label", label);
+        themeToggle.setAttribute("title", label);
+      }
+      if (mobileThemeToggle) {
+        mobileThemeToggle.setAttribute("aria-label", label);
+        mobileThemeToggle.setAttribute("title", label);
+      }
+
+      const themeColor = document.querySelector('meta[name="theme-color"]');
+      if (themeColor) {
+        themeColor.setAttribute("content", isDark ? "#0B1710" : "#FFFFFF");
+      }
+    }
+
+    function toggleTheme() {
+      const isDark = document.documentElement.classList.contains("dark");
+      applyTheme(isDark ? "light" : "dark");
+    }
+
+    if (themeToggle) themeToggle.addEventListener("click", toggleTheme);
+    if (mobileThemeToggle) mobileThemeToggle.addEventListener("click", toggleTheme);
+
+    applyTheme(getSavedTheme());
+
+    const menuToggle = document.getElementById("menuToggle");
+    const mobileMenu = document.getElementById("mobileMenu");
+    const mobileLinks = document.querySelectorAll(".mobile-link");
+
+    function openMobileMenu() {
+      if (!mobileMenu || !menuToggle) return;
+      mobileMenu.classList.remove("closed");
+      mobileMenu.classList.add("open");
+      menuToggle.setAttribute("aria-expanded", "true");
+      menuToggle.setAttribute("aria-label", "Close navigation menu");
+    }
+
+    function closeMobileMenu() {
+      if (!mobileMenu || !menuToggle) return;
+      mobileMenu.classList.remove("open");
+      mobileMenu.classList.add("closed");
+      menuToggle.setAttribute("aria-expanded", "false");
+      menuToggle.setAttribute("aria-label", "Open navigation menu");
+    }
+
+    if (menuToggle && mobileMenu) {
+      menuToggle.addEventListener("click", function () {
+        const isOpen = mobileMenu.classList.contains("open");
+        isOpen ? closeMobileMenu() : openMobileMenu();
+      });
+    }
+
+    mobileLinks.forEach(function (link) {
+      link.addEventListener("click", closeMobileMenu);
+    });
+
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "Escape") closeMobileMenu();
+    });
+
+    document.addEventListener("click", function (event) {
+      if (
+        mobileMenu &&
+        menuToggle &&
+        !mobileMenu.contains(event.target) &&
+        !menuToggle.contains(event.target)
+      ) {
+        closeMobileMenu();
+      }
+    });
+
+    const readNewsButton = document.getElementById("readNewsButton");
+    const closeNewsButton = document.getElementById("closeNewsButton");
+    const fullNewsArticle = document.getElementById("fullNewsArticle");
+
+    if (readNewsButton && fullNewsArticle) {
+      readNewsButton.addEventListener("click", function () {
+        fullNewsArticle.classList.remove("hidden");
+        fullNewsArticle.scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+    }
+
+    if (closeNewsButton && fullNewsArticle) {
+      closeNewsButton.addEventListener("click", function () {
+        fullNewsArticle.classList.add("hidden");
+        const newsSection = document.getElementById("news");
+        if (newsSection) {
+          newsSection.scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+      });
+    }
+
+    const currentYear = document.getElementById("currentYear");
+    if (currentYear) {
+      currentYear.textContent = new Date().getFullYear();
+    }
+
+    const heroVideo = document.getElementById("heroVideo");
+    if (heroVideo) {
+      const playVideo = heroVideo.play();
+      if (playVideo !== undefined) {
+        playVideo.catch(function () {
+          console.log("Hero video autoplay was blocked by the browser.");
+        });
+      }
+    }
+  </script>
+
+</body>
+</html>
